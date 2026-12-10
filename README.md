@@ -1,14 +1,24 @@
-# Joc Spânzurătoarea în Python 🎮
+# Hangman in Python
 
-Acesta este un proiect Python clasic de "Spânzurătoarea", dezvoltat folosind biblioteca `pygame`
+Buta Noris Ionuț
 
-## Cum se joacă
-* La rularea codului se deschide o fereastră grafică ce afișează suportul spânzurătorii și butoane rotunde pentru fiecare literă a alfabetului.
-* **Selectarea literelor:** Dă click pe litere pentru a ghici cuvântul. 
-  * Literele corecte vor primi un contur verde.
-  * Literele greșite vor fi evidențiate cu roșu, iar pe ecran va apărea o parte din omuleț.
-* **Sistem de Scor:** Primești puncte pentru litere ghicite și pierzi puncte pentru greșeli.
-* **Sistem de Hint:** Poți apăsa tasta `H` pentru a primi un indiciu (dezvăluie o literă corectă), dar acest lucru te va costa 40 de puncte.
-* **Condiții de final:** * Ai pierdut dacă depășești numărul de 7 încercări (omulețul este desenat complet).
-  * Ai câștigat dacă ghicești toate literele înainte de a fi "spânzurat".
-* **Restart:** După terminarea jocului (indiferent dacă ai câștigat sau pierdut), apasă tasta `R` pentru a reîncepe jocul imediat.
+A Hangman game with a graphical interface, made with `pygame`. You guess a random word by clicking letters before the man is fully drawn. The interface and the words are in Romanian.
+
+![Gameplay](screenshot.png)
+
+## How to run
+
+```bash
+pip install pygame
+python main.py
+```
+
+## How to play
+
+- Click a letter to guess it: correct letters turn **green**, wrong letters turn **red** and add one part to the man.
+- **7 wrong letters** and you lose; guess the whole word first and you win.
+- **Score:** +20 for a correct letter, −10 for a wrong one, +100 for guessing the word.
+- **H:** hint, reveals one hidden letter for −40 points.
+- **R:** restart with a new word.
+
+The project report (in Romanian) is in [Proiect Python.docx](Proiect%20Python.docx).
