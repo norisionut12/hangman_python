@@ -1,10 +1,8 @@
 # Hangman (Spânzurătoarea), made with pygame.
 # The player guesses a random word by clicking letters on an on-screen keyboard.
-# Each wrong letter draws one more part of the man; after 7 mistakes the round is lost.
-#
-# The names in the code are in Romanian:
-#   cuvant = word, litere_ghicite = guessed letters, greseli = mistakes, scor = score,
-#   butoane = buttons, litera = letter, deseneaza_omul = draw the man, jocul = the game
+# Each wrong letter draws one more part of the man
+# After 7 mistakes the round is lost
+
 
 import pygame
 import random
@@ -34,7 +32,7 @@ SPATIU = 15
 
 # Draws the gallows, then one more body part for each mistake
 def deseneaza_omul(greseli):
-    # Gallows (always visible): base, pole, beam and rope
+    # Base, pole, beam and rope (always visible)
     x = 150
     y = 500
     pygame.draw.line(SCREEN, NEGRU, (x -50, y), (x + 50, y), 5)
@@ -168,7 +166,7 @@ def jocul():
                 am_castigat = True
                 scor += 100
 
-        # 3. Drawing: white background, gallows and man, score, hint text
+        # 3. Drawing: white background, man, score, hint text
         SCREEN.fill(ALB)
         deseneaza_omul(greseli)
         text_scor = FONT_MIC.render("Scor: " + str(scor), True, NEGRU)
